@@ -352,4 +352,49 @@ export const trips = [
     ],
   },
 
+
+  // ----- Lohgad Fort -----
+
+  {
+    id: 'Lohagad-2026',
+    placeName: 'Lohagad Fort',
+    category: 'historical',
+    date: '2026-12-13',
+    city: 'Pune',
+    state: 'Maharashtra',
+    country: 'India',
+    cardImage: '/Lohgad_Fort/Card.webp',
+    heroImage: '/Lohgad_Fort/banner.png',
+    about: [
+      "Rising to an elevation of 3,389 feet near Lonavala, Lohagad Fort—literally the 'Iron Fort'—is one of the most iconic and accessible hill fortresses in the Sahyadri range. Separating the Indrayani and Pavana basins, this historic stronghold holds deep ties to Chhatrapati Shivaji Maharaj and stands as a masterclass in rugged mountain fortification.",
+      "Visiting in mid-December means riding through crisp winter air with clear blue skies and a cool breeze sweeping across the plateau. The pleasant temperature makes climbing the well-laid stone steps through the four sequential gates—Ganesh, Narayan, Hanuman, and Maha Darwaja—completely effortless and enjoyable.",
+      "Taking the entire journey via public transport adds a classic, grounded charm to the trip—catching a PMPML bus from Parvati to Shivajinagar, hopping onto a morning local train to Malavli, and taking a local rickshaw up to the base village. Walking out onto the famous Vinchukata (Scorpion's Tail) bastion and taking in uninterrupted views of Pawna Lake and Visapur Fort makes every bit of the commute worth it.",
+    ],
+    highlights: [
+      'Walking along the iconic Vinchukata (Scorpion’s Tail) fortification wall for sweeping valley views',
+      'Passing through the four historic stone gateways: Ganesh, Narayan, Hanuman, and Maha Darwaja',
+      'Experiencing a seamless budget commute via PMPML bus, Lonavala local train to Malavli, and base rickshaw',
+      'Soaking in clear winter vistas of Pawna Dam backwaters and neighboring Visapur Fort',
+    ],
+    route: [
+      { name: 'Parvati, Pune', lat: 18.4941, lng: 73.8415 },
+      { name: 'Malavli Railway Station Area', lat: 18.7495, lng: 73.4832 },
+      { name: 'Lohagad Fort Base (Lohagadwadi)', lat: 18.7118, lng: 73.4815 },
+    ],
+    gallery: [
+      '/Lohgad_Fort/Photo1.webp',
+      '/Lohgad_Fort/Photo2.webp',
+      '/Lohgad_Fort/Photo3.webp',
+      '/Lohgad_Fort/Photo4.webp',
+      '/Lohgad_Fort/Photo5.webp',
+      '/Lohgad_Fort/Photo6.webp',
+      '/Lohgad_Fort/Photo7.webp',
+      '/Lohgad_Fort/Photo8.webp',
+      '/Lohgad_Fort/Photo9.webp',
+      '/Lohgad_Fort/Photo10.webp',
+      '/Lohgad_Fort/Photo11.webp',
+      '/Lohgad_Fort/Photo12.webp',
+    ],
+  },
+
 ];

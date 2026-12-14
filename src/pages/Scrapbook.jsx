@@ -4,6 +4,7 @@ import { useState } from 'react';
 // Your array of scrapbook pages (order matters!)
 const scrapbookPages = [
     { id: 1, title: 'Chasing Horizons - Pune Loop', image: '/Scrapbook/Page1.jpg', Update_date: '10-November-2026' },
+    { id: 2, title: 'Lohgad Fort - The Iron Fort ', image: '/Scrapbook/Page2.webp', Update_date: '13-December-2026' },
 
 ];
 
